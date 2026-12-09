@@ -167,12 +167,6 @@ export default function LiveMatchPage({ matchCode, muted = false, onBackHome, on
   const maxBowlerBalls = match.settings.maxOversPerBowler * 6;
   const bowlerBallsMap = new Map(inn.bowlingCard.map((bw) => [bw.playerId, bw.legalBalls]));
 
-  const visibleInnNumber =
-    scorecardInn && (scorecardInn === 1 || state.innings[0].isCompleted)
-      ? scorecardInn
-      : state.currentInningsNumber;
-  const cardInn = state.innings[visibleInnNumber - 1];
-
   async function handleStartInnings(e) {
     e.preventDefault();
     setError('');
