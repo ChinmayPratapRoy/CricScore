@@ -5,7 +5,7 @@
 }
 
 html {
-  font-size: 16px;
+  font-size: 14.5px;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -202,7 +202,7 @@ textarea {
 
 @media (min-width: 900px) {
   html {
-    font-size: clamp(16px, 14px + 0.35vw, 19px);
+    font-size: clamp(14px, 12.5px + 0.25vw, 16px);
   }
 
   .card-title {
